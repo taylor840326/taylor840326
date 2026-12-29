@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-green-animate.svg",
+  "backgroundColor": "#0d1117",
+  "foregroundColor": "#f0f6fc",
+  "strongColor": "#ffffff",
+  "weakColor": "#8b949e",
+  "radarColor": "#39d353",
+  "growingAnimation": true,
+  "contribColors": [
+    "#21262d",
+    "#0e4429",
+    "#006d32",
+    "#26a641",
+    "#39d353"
+  ]
+}
